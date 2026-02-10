@@ -8,27 +8,34 @@ A fun Terminal.. thing that displays Lambda logos not designed by me ofc.
 
 #Installation, This is Tuff!
 
-This is mostly ment for fedora users, if you can get it working on any other distro then good for you.
 
-### From COPR (Fedora)
-```bash
-sudo dnf copr enable talellight/unclefetch
-sudo dnf install unclefetch
 
---------------------------------------------------
 
-Then run
-```bash
-unclefetch
-```
-
-### From Source
+### From Source (Still Learning How to Port my Projects to COPR for Fedora)
 
 ```bash
 git clone https://github.com/talellight/UncleFetch
 cd UncleFetch
 python3 main.py
 ```
+### OPTIONAL
+This function adds the ability to type in "unclefetch" into any terminal and have the code execute
+if you want that for some reason.
+```bash
+sudo cp ~/UncleFetch/main.py /usr/local/bin/unclefetch
+sudo chmod +x /usr/local/bin/unclefetch
+```
+How to Remove the Command Alias:
+```bash
+sudo rm /usr/local/bin/unclefetch
+```
+
+UNINSTALLATION GUIDE!!!!
+makes sense lol
+```bash
+rm -rf ~/UncleFetch
+```
+
 
 ## Requirements (IMPORTANT)
 
